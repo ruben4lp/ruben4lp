@@ -8,6 +8,8 @@ Terminé el ciclo de Desarrollo de Aplicaciones Web (DAW), hice prácticas desar
 
 **[Panel de incidencias](https://github.com/ruben4lp/panel-incidencias)**: aplicación full stack con React, Node.js y TypeScript. Tiene registro y login seguros, roles (usuario, técnico y admin) y medidas contra los fallos web más comunes (inyección SQL, XSS, CSRF, fuerza bruta e IDOR). El README explica cada medida.
 
+[Ver demo en vivo](https://panel-incidencias.onrender.com/) · [Ver código](https://github.com/ruben4lp/panel-incidencias)
+
 ## Tecnologías
 
 - **Frontend:** React, TypeScript, JavaScript, HTML, CSS
